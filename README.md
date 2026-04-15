@@ -64,9 +64,9 @@ Implement `parseDigit` (Java/JS/TS/Kotlin), `parse_digit` (Python), or `ParseDig
 
 | Given | Expected |
 |-------|----------|
-| `[" _ ", "| |", "|_|"]` | `"0"` |
-| `["   ", "  |", "  |"]` | `"1"` |
-| `[" _ ", "|_|", "|_|"]` | `"8"` |
+| `[" _ ", "\| \|", "\|_\|"]` | `"0"` |
+| `["   ", "  \|", "  \|"]` | `"1"` |
+| `[" _ ", "\|_\|", "\|_\|"]` | `"8"` |
 
 > Only start this stage when your project compiles and the test suite runs (all tests skipped = green).
 
